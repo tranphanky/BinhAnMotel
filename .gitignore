@@ -1,0 +1,10 @@
+# Runtime private data (auto-created on server startup)
+data/config.json
+data/bookings.json
+data/rate_limit.json
+data/rooms.json
+data/settings.json
+
+# User uploaded room photos
+uploads/rooms/*
+!uploads/rooms/.gitkeep
